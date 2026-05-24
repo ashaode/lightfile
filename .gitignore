@@ -1,0 +1,95 @@
+# ====================
+# LightFile .gitignore
+# ====================
+
+# --- 用户配置文件 ---
+# 如果你将配置抽离为独立文件
+config.php
+config.local.php
+*.local.php
+
+# --- 文件存储目录（保留目录结构，忽略内容） ---
+files/*
+!files/.gitkeep
+
+# --- 系统文件 ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- 日志文件 ---
+*.log
+log/
+logs/
+
+# --- 临时文件 ---
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+# Emacs
+\#*\#
+.\#*
+
+# --- 上传/缓存 ---
+uploads/
+cache/
+tmp/
+temp/
+
+# --- 包管理器 ---
+composer.lock
+vendor/
+node_modules/
+package-lock.json
+yarn.lock
+
+# --- IDE / 编辑器 ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+*.code-workspace
+.history/
+*.sublime-workspace
+
+# --- 操作系统 ---
+# Windows
+Thumbs.db
+# Linux
+.directory
+# macOS
+.DS_Store
+._*
+
+# --- 环境 / 密钥 ---
+.env
+.env.*
+!.env.example
+
+# --- 备份 ---
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# --- 测试 ---
+phpunit.xml
+tests/
+coverage/
+
+# --- Docker ---
+docker-compose.override.yml
