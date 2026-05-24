@@ -75,7 +75,7 @@ pkg install nginx php php-fpm
 ```bash
 cd /data/data/com.termux/files/usr/share/nginx/html
 # 下载 index.php
-curl -O https://raw.githubusercontent.com/ashaode123/LightFile/main/index.php
+curl -O https://github.com/ashaode/lightfile.git
 ```
 
 ### 3. 创建存储目录
