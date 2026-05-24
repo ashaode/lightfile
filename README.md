@@ -21,14 +21,13 @@
 
 ## 📸 界面预览
 
-<!-- 请替换为实际截图链接 -->
-| 登录页 | 文件浏览 |
+| 登录页 | 电脑端 |
 |--------|----------|
-| ![登录](screenshots/login.png) | ![浏览](screenshots/browser.png) |
+| ![登录](screenshots/Screenshot_login.png) | ![浏览](screenshots/Screenshot_PC.png) |
 
-| 上传文件 | 移动端 |
+| 平板 | 移动端 |
 |----------|--------|
-| ![上传](screenshots/upload.png) | ![手机](screenshots/mobile.png) |
+| ![平板](screenshots/Screenshot_pad.png.png) | ![手机](screenshots/Screenshot_phone.jpg) |
 
 ---
 
